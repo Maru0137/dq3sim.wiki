@@ -1,5 +1,5 @@
 
-## 体力成長のシミュレーション結果 (10万回)
+## 体力成長のシミュレーション結果 (サンプル数10万)
 * 勇者
   * [怠け者](http://dq3rta-status-simulation.s3-website-ap-northeast-1.amazonaws.com/hero_lazy.html)
   * [豪傑](http://dq3rta-status-simulation.s3-website-ap-northeast-1.amazonaws.com/hero_valiant.html)
